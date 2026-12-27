@@ -25,3 +25,5 @@ This project was architected, implemented, tested, and verified autonomously usi
   * `devstral-small-2:24b` — Function Coder and Final Holistic UX/Logic Reviewer.
   * `qwen2.5-coder:14b` — Module & Class Assembler.
 * **Automated Verification:** Deterministic AST/link/timing audits, headless `unittest` suites, and simulated GUI smoke tests.
+
+[![Donate with PayPal](https://img.shields.io/badge/Donate-PayPal-00457C?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/robertzagar)
